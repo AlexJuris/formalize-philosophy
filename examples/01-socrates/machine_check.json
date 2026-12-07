@@ -1,0 +1,29 @@
+{
+  "schema_version": "argument-check/v1",
+  "status": "VALID",
+  "source_sha256": "f0394ecb8bb379bfcc2c34c82d64638d77207e84d26b8b149dc9d65bae5436ac",
+  "input_sha256": "987fac91b2c84e229ac7d393a3f77822733a1b84df24fea79ba9d20d2c6f52cb",
+  "argument_type": "deductive",
+  "logic_system": "fol",
+  "backend": {
+    "name": "z3",
+    "version": "5.5.0",
+    "available": true
+  },
+  "premises_consistency": "CONSISTENT",
+  "conclusion_tautology": false,
+  "vacuous_valid": false,
+  "circularity_suspect": false,
+  "direct_repetition_of": [],
+  "supplemented_premises": [],
+  "supplemented_conclusion": null,
+  "countermodel": null,
+  "diagnostics": [],
+  "fidelity": {
+    "status": "UNRESOLVED",
+    "confidence": "not_assessed",
+    "note": "机器只校验公式间关系；自然语言忠实性须由原文证据、反例与单模型语义复核另行评估。"
+  },
+  "entailment_query": "P1 ∧ … ∧ Pn ∧ ¬C",
+  "solver_result": "unsat"
+}

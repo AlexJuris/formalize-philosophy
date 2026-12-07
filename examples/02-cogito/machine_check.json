@@ -1,0 +1,35 @@
+{
+  "schema_version": "argument-check/v1",
+  "status": "VALID",
+  "source_sha256": "92f2f47050c7c882cf4a4d8fd80c13c951ab2c1afc3dcf6f0815b1b0a4dcde79",
+  "input_sha256": "521ad32bc4973225ae4d44099b832d478bd98d8c419136281bb5f577ff6736be",
+  "argument_type": "deductive",
+  "logic_system": "fol",
+  "backend": {
+    "name": "z3",
+    "version": "5.5.0",
+    "available": true
+  },
+  "premises_consistency": "CONSISTENT",
+  "conclusion_tautology": true,
+  "vacuous_valid": false,
+  "circularity_suspect": false,
+  "direct_repetition_of": [],
+  "supplemented_premises": [],
+  "supplemented_conclusion": null,
+  "countermodel": null,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "TAUTOLOGICAL_CONCLUSION",
+      "message": "结论自身为重言式；有效性不依赖这些前提提供的实质信息。"
+    }
+  ],
+  "fidelity": {
+    "status": "UNRESOLVED",
+    "confidence": "not_assessed",
+    "note": "机器只校验公式间关系；自然语言忠实性须由原文证据、反例与单模型语义复核另行评估。"
+  },
+  "entailment_query": "P1 ∧ … ∧ Pn ∧ ¬C",
+  "solver_result": "unsat"
+}

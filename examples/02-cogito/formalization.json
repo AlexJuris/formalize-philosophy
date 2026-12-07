@@ -1,0 +1,47 @@
+{
+  "status": "formalized",
+  "argument_type": "deductive",
+  "premises": [
+    {
+      "id": "P1",
+      "text": "I think.",
+      "provenance": "explicit",
+      "evidence": ["I think"]
+    }
+  ],
+  "conclusion": {
+    "text": "I am.",
+    "provenance": "explicit",
+    "evidence": ["I am"]
+  },
+  "logic": {
+    "system": "fol",
+    "reason": "This deliberately simplified reading treats thinking as a property of the speaker and existence as self-identity with some object in the non-empty domain."
+  },
+  "signature": [
+    {"symbol": "Think", "kind": "predicate", "arity": 1, "meaning": "x thinks"},
+    {"symbol": "i", "kind": "constant", "arity": 0, "meaning": "the speaker"}
+  ],
+  "formulas": [
+    {"id": "P1", "expression": "Think(i)"},
+    {"id": "C", "expression": "∃x (x = i)"}
+  ],
+  "assumptions": [
+    "The domain is non-empty.",
+    "The constant i is necessarily denoting under classical FOL.",
+    "‘I am’ is reduced to the existence of the object denoted by i, not to a substantive theory of selfhood."
+  ],
+  "alternative_readings": [
+    {
+      "description": "The Cogito may be read as an intuition or performance rather than a syllogistic inference.",
+      "impact": "That reading should not be forced into this one-premise deductive skeleton."
+    },
+    {
+      "description": "If empty names or non-denoting singular terms are allowed, a free-logic treatment may be needed.",
+      "impact": "The conclusion need not be a tautology, and the present backend must route rather than decide it."
+    }
+  ],
+  "notes": [
+    "The formal result concerns only this schematic translation; it does not settle Descartes interpretation or prove a substantial self."
+  ]
+}

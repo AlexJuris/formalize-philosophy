@@ -1,0 +1,44 @@
+{
+  "status": "formalized",
+  "argument_type": "deductive",
+  "premises": [
+    {
+      "id": "P1",
+      "text": "All humans are mortal.",
+      "provenance": "explicit",
+      "evidence": ["All humans are mortal"]
+    },
+    {
+      "id": "P2",
+      "text": "Socrates is human.",
+      "provenance": "explicit",
+      "evidence": ["Socrates is human"]
+    }
+  ],
+  "conclusion": {
+    "text": "Socrates is mortal.",
+    "provenance": "explicit",
+    "evidence": ["Socrates is mortal"]
+  },
+  "logic": {
+    "system": "fol",
+    "reason": "The inference depends on universal quantification and predication of an individual."
+  },
+  "signature": [
+    {"symbol": "Human", "kind": "predicate", "arity": 1, "meaning": "x is human"},
+    {"symbol": "Mortal", "kind": "predicate", "arity": 1, "meaning": "x is mortal"},
+    {"symbol": "s", "kind": "constant", "arity": 0, "meaning": "Socrates"}
+  ],
+  "formulas": [
+    {"id": "P1", "expression": "∀x (Human(x) → Mortal(x))"},
+    {"id": "P2", "expression": "Human(s)"},
+    {"id": "C", "expression": "Mortal(s)"}
+  ],
+  "assumptions": [
+    "The domain is non-empty and s denotes Socrates throughout the argument."
+  ],
+  "alternative_readings": [],
+  "notes": [
+    "This is a textbook-style reconstruction, not a verbatim quotation from Aristotle."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "argument-check/v1",
+  "status": "UNRESOLVED",
+  "source_sha256": "819594384b621588c648618f2311734fd4bd629876e93bd87bfdc071e296fc86",
+  "input_sha256": "841c8aabfb673ae5911ae55a8592766183bb73bf2b12c0ad40bef102a7d4c91e",
+  "argument_type": "deductive",
+  "logic_system": "modal",
+  "backend": {
+    "name": "z3",
+    "version": "5.5.0",
+    "available": true
+  },
+  "premises_consistency": "UNKNOWN",
+  "conclusion_tautology": null,
+  "vacuous_valid": null,
+  "circularity_suspect": false,
+  "direct_repetition_of": [],
+  "supplemented_premises": [],
+  "supplemented_conclusion": null,
+  "countermodel": null,
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "ROUTE_REQUIRED",
+      "message": "形式化状态为 needs_different_logic，当前不能进行演绎有效性判定。",
+      "route_to": "modal"
+    }
+  ],
+  "fidelity": {
+    "status": "UNRESOLVED",
+    "confidence": "not_assessed",
+    "note": "机器只校验公式间关系；自然语言忠实性须由原文证据、反例与单模型语义复核另行评估。"
+  }
+}

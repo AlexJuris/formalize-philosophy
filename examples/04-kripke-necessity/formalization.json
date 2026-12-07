@@ -1,0 +1,43 @@
+{
+  "status": "needs_different_logic",
+  "argument_type": "deductive",
+  "premises": [
+    {
+      "id": "P1",
+      "text": "Hesperus is identical with Phosphorus.",
+      "provenance": "explicit",
+      "evidence": ["Hesperus is identical with Phosphorus"]
+    },
+    {
+      "id": "P2",
+      "text": "If Hesperus is identical with Phosphorus, then necessarily Hesperus is identical with Phosphorus.",
+      "provenance": "explicit",
+      "evidence": ["If Hesperus is identical with Phosphorus, then necessarily Hesperus is identical with Phosphorus"]
+    }
+  ],
+  "conclusion": {
+    "text": "Necessarily, Hesperus is identical with Phosphorus.",
+    "provenance": "explicit",
+    "evidence": ["necessarily, Hesperus is identical with Phosphorus"]
+  },
+  "logic": {
+    "system": "modal",
+    "reason": "The conclusion and second premise contain necessity. Treating necessity as an ordinary predicate would erase the very modal distinction under examination."
+  },
+  "signature": [],
+  "formulas": [],
+  "assumptions": [
+    "A modal treatment would need to state whether Hesperus and Phosphorus are rigid designators.",
+    "The intended necessity is weak actual-world-inclusive necessity unless another modal semantics is explicitly selected."
+  ],
+  "alternative_readings": [
+    {
+      "description": "One may omit the necessity operator and check only an extensional identity argument.",
+      "impact": "That changes the argument and must not be reported as a check of the modal conclusion."
+    }
+  ],
+  "notes": [
+    "This is a schematic reconstruction associated with Kripke's necessity-of-identity discussion, not a verbatim quotation.",
+    "The expected machine result is UNRESOLVED with a modal routing diagnostic, not VALID."
+  ]
+}

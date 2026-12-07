@@ -1,0 +1,50 @@
+{
+  "status": "formalized",
+  "argument_type": "deductive",
+  "premises": [
+    {
+      "id": "P1",
+      "text": "Hesperus is Phosphorus.",
+      "provenance": "explicit",
+      "evidence": ["Hesperus is Phosphorus"]
+    },
+    {
+      "id": "P2",
+      "text": "Hesperus is visible in the morning.",
+      "provenance": "explicit",
+      "evidence": ["Hesperus is visible in the morning"]
+    }
+  ],
+  "conclusion": {
+    "text": "Phosphorus is visible in the morning.",
+    "provenance": "explicit",
+    "evidence": ["Phosphorus is visible in the morning"]
+  },
+  "logic": {
+    "system": "fol",
+    "reason": "The argument uses identity and substitution in an extensional predicate context."
+  },
+  "signature": [
+    {"symbol": "h", "kind": "constant", "arity": 0, "meaning": "Hesperus"},
+    {"symbol": "p", "kind": "constant", "arity": 0, "meaning": "Phosphorus"},
+    {"symbol": "MorningVisible", "kind": "predicate", "arity": 1, "meaning": "x is visible in the morning"}
+  ],
+  "formulas": [
+    {"id": "P1", "expression": "h = p"},
+    {"id": "P2", "expression": "MorningVisible(h)"},
+    {"id": "C", "expression": "MorningVisible(p)"}
+  ],
+  "assumptions": [
+    "Both names denote objects in the same non-empty domain.",
+    "‘Visible in the morning’ is treated extensionally in this reconstruction."
+  ],
+  "alternative_readings": [
+    {
+      "description": "Replace visibility with a belief or knowledge operator, such as ‘Aristotle knows that Hesperus is visible in the morning’.",
+      "impact": "Identity alone does not license naive substitution inside that intensional context; epistemic or intensional logic is required."
+    }
+  ],
+  "notes": [
+    "This is an illustrative reconstruction associated with Frege's Hesperus–Phosphorus problem, not a verbatim quotation from Frege."
+  ]
+}
